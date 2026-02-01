@@ -1,0 +1,14 @@
+data,produto,categoria,quantidade,preco_unitario,fornecedor
+2024-01-02,Papel A4,Escritório,10,28,OfficePlus
+2024-01-05,Detergente,Limpeza,15,4,LimpaBem
+2024-01-10,Luvas descartáveis,Saúde,30,1.5,MedCare
+2024-02-01,Papel A4,Escritório,12,29,OfficePlus
+2024-02-08,Álcool 70%,Limpeza,20,6,LimpaBem
+2024-02-15,Luvas descartáveis,Saúde,25,1.6,MedCare
+2024-03-01,Papel A4,Escritório,15,30,OfficePlus
+2024-03-08,Detergente,Limpeza,18,4.2,LimpaBem
+2024-03-15,Luvas descartáveis,Saúde,40,1.7,MedCare
+2025-03-16, Luvas descartáveis, Saúde,30,1.9,MedCare
+2025-01-19, Luvas descartáveis, Saúde,30,1.9,MedCare
+2025-04-20, Luvas descartáveis, Saúde,30,1.9,MedCare
+2025-02-16, Luvas descartáveis, Saúde,30,1.9,MedCare
